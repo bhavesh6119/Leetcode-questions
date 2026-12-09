@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0141-linked-list-cycle) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0295-find-median-from-data-stream) |
@@ -812,6 +815,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0455-assign-cookies) |
 ## Quickselect
 |  |
@@ -955,5 +959,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0075-sort-colors) |
 | [1859-sorting-the-sentence](https://github.com/bhavesh6119/Leetcode-questions/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
