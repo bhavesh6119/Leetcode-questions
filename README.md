@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0031-next-permutation](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0053-maximum-subarray) |
