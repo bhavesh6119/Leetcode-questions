@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0055-jump-game) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0070-climbing-stairs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/bhavesh6119/Leetcode-questions/tree/master/0073-set-matrix-zeroes) |
